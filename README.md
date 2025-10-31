@@ -1,3 +1,1 @@
-<div align="center">
-  <h1>Hola, soy Rafael!</h1>
-</div>
+![Header Image](https://github.com/Rafix13/Rafael-Rafael/blob/main/Fondo.png)
